@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #FFF8E1;
+    text-align: center;
+    color: #222;
+}
+
+.hidden {
+    display: none;
+}
+
+.header {
+    background: #000;
+    color: white;
+    padding: 20px;
+}
+
+.logo {
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.app-title {
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+.main-container, .content-container {
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.main-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 240px;
+}
+
+.main-btn:hover {
+    background: #0056b3;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.descriptionTitles {
+    font-size: 26px;
+    color: #007bff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.descriptionSubtitles {
+    font-size: 18px;
+    color: #023670;
+    margin-bottom: 6px;
+}
+
+.operations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+    text-align: left;
+    width: 320px;
+    margin: 0 auto 20px auto;
+}
+
+form {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: left;
+    background: rgba(255,255,255,0.6);
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.form-row label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row input[type="number"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.products-fieldset {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    background: rgba(255,255,255,0.8);
+}
+
+.product-row {
+    display: grid;
+    grid-template-columns: 24px 1fr auto 90px;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.product-row .prd-name {
+    font-weight: 600;
+}
+
+.product-row .prd-price {
+    justify-self: end;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.product-row .prd-qty {
+    width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+
+.result-area {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #1b4b8f;
+}
